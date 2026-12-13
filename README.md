@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**FajarHeryanto/FajarHeryanto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="./fajar-profile_2.gif" width="100%" alt="Fajar Heryanto Saputra - GitHub Profile" />
 
-Here are some ideas to get you started:
+  <br /><br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <a href="https://github.com/FajarHeryanto?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-0a0a0d?style=for-the-badge&logo=github&logoColor=f4f4f6" alt="Repositories" />
+  </a>
+  <a href="mailto:fajarheryantosaputra@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0a0a0d?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
+  </a>
+
+</div>
